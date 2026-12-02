@@ -1,3 +1,12 @@
+## 1.84.3 (2026-11-28)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#23) ([667c4](https://github.com/tomasbjerre/violation-comments-to-github-lib/commit/667c49b3a6600b0) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#22) ([cb8d0](https://github.com/tomasbjerre/violation-comments-to-github-lib/commit/cb8d0a025386b88) renovate[bot])  
+- update dependency gradle to v9.9.2 (#21) ([e273e](https://github.com/tomasbjerre/violation-comments-to-github-lib/commit/e273e2c816e7194) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#20) ([4f6e2](https://github.com/tomasbjerre/violation-comments-to-github-lib/commit/4f6e21973953eea) renovate[bot])  
+- update dependency se.bjurr.violations:violation-comments-lib to v1.111.3 (#19) ([d8701](https://github.com/tomasbjerre/violation-comments-to-github-lib/commit/d8701549812007a) renovate[bot])  
 ## 1.84.2 (2026-10-24)
 
 ### Dependency updates
